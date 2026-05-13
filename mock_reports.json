@@ -1,0 +1,68 @@
+{
+  "profitLoss": {
+    "period": "April 2024 - March 2025",
+    "income": [
+      { "name": "Sales Account", "amount": 1500000 },
+      { "name": "Service Revenue", "amount": 500000 },
+      { "name": "Other Income", "amount": 50000 }
+    ],
+    "expenses": [
+      { "name": "Rent Expense", "amount": 120000 },
+      { "name": "Salaries Expense", "amount": 600000 },
+      { "name": "Utilities Expense", "amount": 60000 },
+      { "name": "Office Supplies", "amount": 30000 },
+      { "name": "Travel Expense", "amount": 45000 },
+      { "name": "Insurance Expense", "amount": 24000 }
+    ],
+    "totalIncome": 2050000,
+    "totalExpenses": 879000,
+    "netProfit": 1171000
+  },
+  "balanceSheet": {
+    "period": "As on March 31, 2025",
+    "assets": [
+      { "name": "Cash Account", "nature": "Debit", "amount": 500000 },
+      { "name": "Bank Account", "nature": "Debit", "amount": 750000 },
+      { "name": "Accounts Receivable", "nature": "Debit", "amount": 300000 },
+      { "name": "Inventory", "nature": "Debit", "amount": 200000 },
+      { "name": "Furniture & Fixtures", "nature": "Debit", "amount": 150000 },
+      { "name": "Equipment", "nature": "Debit", "amount": 250000 }
+    ],
+    "liabilities": [
+      { "name": "Accounts Payable", "nature": "Credit", "amount": 180000 },
+      { "name": "Bank Loan", "nature": "Credit", "amount": 500000 },
+      { "name": "GST Payable", "nature": "Credit", "amount": 45000 }
+    ],
+    "equity": [
+      { "name": "Capital Account", "nature": "Credit", "amount": 800000 },
+      { "name": "Retained Earnings", "nature": "Credit", "amount": 1171000 }
+    ],
+    "totalAssets": 2150000,
+    "totalLiabilities": 725000,
+    "totalEquity": 1971000
+  },
+  "trialBalance": [
+    { "name": "Cash Account", "debit": 500000, "credit": 0 },
+    { "name": "Bank Account", "debit": 750000, "credit": 0 },
+    { "name": "Accounts Receivable", "debit": 300000, "credit": 0 },
+    { "name": "Inventory", "debit": 200000, "credit": 0 },
+    { "name": "Furniture & Fixtures", "debit": 150000, "credit": 0 },
+    { "name": "Equipment", "debit": 250000, "credit": 0 },
+    { "name": "Accounts Payable", "debit": 0, "credit": 180000 },
+    { "name": "Bank Loan", "debit": 0, "credit": 500000 },
+    { "name": "GST Payable", "debit": 0, "credit": 45000 },
+    { "name": "Capital Account", "debit": 0, "credit": 800000 },
+    { "name": "Retained Earnings", "debit": 0, "credit": 1171000 },
+    { "name": "Sales Account", "debit": 0, "credit": 1500000 },
+    { "name": "Service Revenue", "debit": 0, "credit": 500000 },
+    { "name": "Other Income", "debit": 0, "credit": 50000 },
+    { "name": "Rent Expense", "debit": 120000, "credit": 0 },
+    { "name": "Salaries Expense", "debit": 600000, "credit": 0 },
+    { "name": "Utilities Expense", "debit": 60000, "credit": 0 },
+    { "name": "Office Supplies", "debit": 30000, "credit": 0 },
+    { "name": "Travel Expense", "debit": 45000, "credit": 0 },
+    { "name": "Insurance Expense", "debit": 24000, "credit": 0 }
+  ],
+  "totalDebits": 2984000,
+  "totalCredits": 2984000
+}
